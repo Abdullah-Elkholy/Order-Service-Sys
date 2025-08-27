@@ -1,0 +1,4 @@
+2025-08-03 12:53:27.921 +03:00 [INF] HTTP GET /swagger/index.html responded 200 in 229.8342 ms
+2025-08-03 12:53:28.573 +03:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 24.6910 ms
+2025-08-03 12:53:59.216 +03:00 [INF] HTTP POST /api/order/submit responded 201 in 165.6521 ms
+2025-08-03 12:53:59.244 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 4.8373 ms

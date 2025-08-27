@@ -1,0 +1,17 @@
+2025-08-07 13:21:46.961 +03:00 [INF] HTTP GET /swagger/index.html responded 200 in 166.5526 ms
+2025-08-07 13:21:47.829 +03:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 29.3443 ms
+2025-08-07 13:21:47.829 +03:00 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Order'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-08-07 13:21:49.404 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 2571.9514 ms
+2025-08-07 13:22:04.298 +03:00 [INF] HTTP POST /api/order/submit responded 201 in 711.7838 ms
+2025-08-07 13:22:04.394 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 88.9067 ms
+2025-08-07 14:01:20.069 +03:00 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Order'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-08-07 14:01:21.579 +03:00 [INF] HTTP GET /swagger/index.html responded 200 in 250.0198 ms
+2025-08-07 14:01:22.029 +03:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 46.9832 ms
+2025-08-07 14:01:23.064 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 6392.1286 ms
+2025-08-07 14:02:09.163 +03:00 [INF] HTTP POST /api/order/submit responded 201 in 782.6360 ms
+2025-08-07 14:02:09.262 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 86.5098 ms
+2025-08-07 14:25:41.811 +03:00 [INF] HTTP GET /swagger/index.html responded 200 in 134.3971 ms
+2025-08-07 14:25:42.061 +03:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 22.0346 ms
+2025-08-07 14:26:17.496 +03:00 [INF] HTTP POST /api/order/submit responded 201 in 2143.4764 ms
+2025-08-07 14:26:17.922 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 403.9238 ms
+2025-08-07 14:26:32.027 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 23.6050 ms

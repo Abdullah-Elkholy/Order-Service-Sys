@@ -1,0 +1,12 @@
+2025-08-01 18:34:09.939 +03:00 [INF] HTTP POST /api/order/submit responded 201 in 130.7067 ms
+2025-08-01 18:34:09.939 +03:00 [INF] HTTP POST /api/order/submit responded 201 in 130.7070 ms
+2025-08-01 18:34:09.983 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 6.2899 ms
+2025-08-01 18:34:09.983 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 6.3246 ms
+2025-08-01 18:34:10.232 +03:00 [INF] HTTP POST /api/order/submit responded 201 in 2.5392 ms
+2025-08-01 18:34:10.290 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 0.5406 ms
+2025-08-01 18:34:10.759 +03:00 [INF] HTTP POST /api/order/submit responded 201 in 1.0889 ms
+2025-08-01 18:34:10.767 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 0.5607 ms
+2025-08-01 18:34:11.241 +03:00 [INF] HTTP POST /api/order/submit responded 201 in 1.0872 ms
+2025-08-01 18:34:11.249 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 0.5514 ms
+2025-08-01 18:34:11.807 +03:00 [INF] HTTP POST /api/order/submit responded 201 in 1.4372 ms
+2025-08-01 18:34:11.815 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 0.6289 ms

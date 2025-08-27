@@ -1,0 +1,22 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "OrderService\\OrderService.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "OrderClientApp\\OrderClientApp.csproj",
+        "Action": "Start",
+        "DebugTarget": "OrderClientApp"
+      },
+      {
+        "Path": "RabbitMQConsumerService\\RabbitMQConsumerService.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      }
+    ]
+  }
+]

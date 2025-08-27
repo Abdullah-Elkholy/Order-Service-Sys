@@ -1,0 +1,26 @@
+2025-08-07 10:45:27.123 +03:00 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Order'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-08-07 10:45:29.383 +03:00 [INF] HTTP GET /swagger/index.html responded 200 in 268.7205 ms
+2025-08-07 10:45:29.686 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 3459.4920 ms
+2025-08-07 10:45:30.197 +03:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 33.5815 ms
+2025-08-07 10:45:38.341 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 40.1679 ms
+2025-08-07 10:45:40.815 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 111.1473 ms
+2025-08-07 10:46:07.973 +03:00 [INF] HTTP POST /api/order/submit responded 201 in 977.4424 ms
+2025-08-07 10:46:07.991 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 5.7940 ms
+2025-08-07 11:55:33.006 +03:00 [INF] HTTP GET /swagger/index.html responded 200 in 175.7100 ms
+2025-08-07 11:55:33.362 +03:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 23.3400 ms
+2025-08-07 12:00:22.644 +03:00 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Order'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-08-07 12:00:23.751 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 1891.6109 ms
+2025-08-07 12:00:38.684 +03:00 [INF] HTTP POST /api/order/submit responded 201 in 744.4871 ms
+2025-08-07 12:00:38.802 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 111.3370 ms
+2025-08-07 12:01:47.765 +03:00 [INF] HTTP POST /api/order/submit responded 201 in 65.8046 ms
+2025-08-07 12:01:47.780 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 5.1883 ms
+2025-08-07 12:01:48.264 +03:00 [INF] HTTP POST /api/order/submit responded 201 in 37.9547 ms
+2025-08-07 12:01:48.276 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 5.8794 ms
+2025-08-07 12:01:48.785 +03:00 [INF] HTTP POST /api/order/submit responded 201 in 77.4159 ms
+2025-08-07 12:01:48.796 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 5.0500 ms
+2025-08-07 13:19:41.556 +03:00 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Order'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-08-07 13:19:41.567 +03:00 [INF] HTTP GET /swagger/index.html responded 200 in 191.6213 ms
+2025-08-07 13:19:42.135 +03:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 21.7757 ms
+2025-08-07 13:19:44.920 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 5160.3644 ms
+2025-08-07 13:20:22.297 +03:00 [INF] HTTP POST /api/order/submit responded 201 in 760.5254 ms
+2025-08-07 13:20:22.409 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 99.5275 ms

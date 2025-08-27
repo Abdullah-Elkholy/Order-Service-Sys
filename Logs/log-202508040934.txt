@@ -1,0 +1,13 @@
+2025-08-04 09:34:23.957 +03:00 [INF] HTTP GET /swagger/index.html responded 200 in 224.8039 ms
+2025-08-04 09:34:24.728 +03:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 26.3056 ms
+2025-08-04 09:34:45.641 +03:00 [INF] HTTP POST /api/order/submit responded 201 in 2342.9004 ms
+2025-08-04 09:34:45.674 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 6.1504 ms
+2025-08-04 09:34:46.000 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 4.1034 ms
+2025-08-04 09:34:48.643 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 1.4928 ms
+2025-08-04 09:34:49.497 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 0.8098 ms
+2025-08-04 09:34:49.505 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 0.6584 ms
+2025-08-04 09:34:49.853 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 0.8990 ms
+2025-08-04 09:34:49.858 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 1.3197 ms
+2025-08-04 09:34:50.148 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 0.8070 ms
+2025-08-04 09:34:50.153 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 0.6523 ms
+2025-08-04 09:34:50.855 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 1.0031 ms

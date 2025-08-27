@@ -1,2 +1,0 @@
-2025-08-01 18:25:11.147 +03:00 [INF] HTTP POST /api/order/submit responded 201 in 8.5085 ms
-2025-08-01 18:25:11.162 +03:00 [INF] HTTP GET /api/order/OrdersList responded 200 in 1.6920 ms
